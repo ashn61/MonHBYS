@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 venv/
+.venv/
+backend/venv/
+backend/.venv/
 __pycache__/
 *.pyc
 *.pyo
@@ -17,6 +20,11 @@ dist/
 *.sqlite
 *.sqlite3
 backend/klinikbulut.db
+
+# Logs
+*.log
+frontend_dev.log
+backend_dev.log
 
 # Environment variables & local configs
 .env
