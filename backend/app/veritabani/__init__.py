@@ -1,0 +1,3 @@
+"""
+KlinikBulut - Veritabanı Paketi
+"""

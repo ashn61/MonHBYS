@@ -1,0 +1,2 @@
+# Bu dizin Alembic migration dosyalarını barındırır.
+# İlk migration: alembic revision --autogenerate -m "ilk_sema_olusturma"

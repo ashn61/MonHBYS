@@ -1,0 +1,46 @@
+version: "3.9"
+
+services:
+  # ─── PostgreSQL Veritabanı ───────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: klinikbulut_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_KULLANICI:-klinikbulut}
+      POSTGRES_PASSWORD: ${POSTGRES_SIFRE:-klinikbulut_gizli_123}
+      POSTGRES_DB: ${POSTGRES_VERITABANI:-klinikbulut_db}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_veri:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_KULLANICI:-klinikbulut}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ─── Backend API (FastAPI) ───────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: klinikbulut_backend
+    restart: unless-stopped
+    environment:
+      VERITABANI_URL: "postgresql+asyncpg://${POSTGRES_KULLANICI:-klinikbulut}:${POSTGRES_SIFRE:-klinikbulut_gizli_123}@postgres:5432/${POSTGRES_VERITABANI:-klinikbulut_db}"
+      JWT_GIZLI_ANAHTAR: ${JWT_GIZLI_ANAHTAR:-super-gizli-anahtar-degistirin}
+      JWT_ALGORITMA: ${JWT_ALGORITMA:-HS256}
+      JWT_SURE_DAKIKA: ${JWT_SURE_DAKIKA:-60}
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - ./backend:/uygulama
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: uvicorn app.ana_uygulama:uygulama --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  postgres_veri:
+    driver: local

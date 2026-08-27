@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build & Next.js
+.next/
+out/
+build/
+dist/
+
+# Database & Storage
+*.db
+*.sqlite
+*.sqlite3
+backend/klinikbulut.db
+
+# Environment variables & local configs
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# IDE & System
+.DS_Store
+.idea/
+.vscode/
+*.swp

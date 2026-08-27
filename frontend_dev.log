@@ -1,0 +1,1462 @@
+
+> klinikbulut-frontend@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 3.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.5s (505 modules)
+ GET / 200 in 488ms
+ ✓ Compiled in 126ms (256 modules)
+ ✓ Compiled /_not-found in 192ms (485 modules)
+ GET /login 404 in 265ms
+ GET / 200 in 62ms
+ ✓ Compiled in 106ms (258 modules)
+ ✓ Compiled in 85ms (256 modules)
+ ✓ Compiled in 339ms (501 modules)
+ ✓ Compiled in 80ms (258 modules)
+ ✓ Compiled in 72ms (258 modules)
+ ✓ Compiled in 48ms (487 modules)
+ ✓ Compiled in 83ms (258 modules)
+ ✓ Compiled in 78ms (487 modules)
+ ✓ Compiled in 374ms (514 modules)
+ ✓ Compiled in 119ms (259 modules)
+ ✓ Compiled in 74ms (259 modules)
+ ✓ Compiled in 77ms (259 modules)
+ ✓ Compiled in 94ms (514 modules)
+ ✓ Compiled in 145ms (259 modules)
+ ✓ Compiled in 48ms (500 modules)
+ ✓ Compiled in 106ms (259 modules)
+ ✓ Compiled in 46ms (500 modules)
+ ✓ Compiled in 140ms (259 modules)
+ ✓ Compiled in 67ms (500 modules)
+ GET / 200 in 128ms
+ GET / 200 in 27ms
+ ✓ Compiled /giris in 395ms (542 modules)
+ ✓ Compiled /kayit in 128ms (548 modules)
+ GET / 200 in 71ms
+ GET /giris 200 in 80ms
+ GET /kayit 200 in 69ms
+ GET /giris 200 in 24ms
+ ✓ Compiled in 435ms (562 modules)
+ GET /giris 200 in 106ms
+ ○ Compiling /dashboard/asistan ...
+ ✓ Compiled /dashboard/asistan in 666ms (597 modules)
+ ✓ Compiled /dashboard/hastalar in 235ms (611 modules)
+ ✓ Compiled /_not-found in 157ms (614 modules)
+ GET /dashboard/randevular 404 in 65ms
+ GET /dashboard/asistan 200 in 53ms
+ GET /dashboard/ayarlar 404 in 22ms
+ GET /dashboard/asistan 200 in 33ms
+ ✓ Compiled /dashboard/hekim in 440ms (623 modules)
+ ✓ Compiled /_not-found in 106ms (626 modules)
+ GET /dashboard/sablonlar 404 in 67ms
+ GET /dashboard/hastalar 200 in 46ms
+ GET /dashboard/hekim 200 in 24ms
+ GET /dashboard/sablonlar 404 in 25ms
+ GET /dashboard/hekim 200 in 34ms
+ ✓ Compiled in 740ms (623 modules)
+ ✓ Compiled in 598ms (609 modules)
+ ✓ Compiled in 796ms (609 modules)
+ GET /dashboard/hekim 200 in 127ms
+ ○ Compiling /dashboard/yonetici ...
+ ✓ Compiled /dashboard/yonetici in 551ms (625 modules)
+ ✓ Compiled /dashboard/kullanicilar in 205ms (637 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 519ms (633 modules)
+ GET /dashboard/sablonlar 404 in 87ms
+ GET /dashboard/hastalar 200 in 56ms
+ ✓ Compiled /dashboard/kullanicilar in 178ms (320 modules)
+ GET /dashboard/yonetici 200 in 116ms
+ ✓ Compiled in 787ms (640 modules)
+ ✓ Compiled in 133ms (327 modules)
+ ✓ Compiled in 194ms (327 modules)
+ ✓ Compiled in 681ms (640 modules)
+ ✓ Compiled in 411ms (327 modules)
+ ✓ Compiled in 396ms (327 modules)
+ ✓ Compiled in 110ms (327 modules)
+ ✓ Compiled in 130ms (327 modules)
+ ✓ Compiled in 496ms (626 modules)
+ ✓ Compiled in 183ms (327 modules)
+ ✓ Compiled in 564ms (626 modules)
+ GET /dashboard/hastalar 200 in 122ms
+ ✓ Compiled /giris in 230ms (317 modules)
+ ✓ Compiled /dashboard/muayene in 342ms (636 modules)
+ ✓ Compiled /dashboard/sablonlar in 234ms (650 modules)
+ ✓ Compiled /_not-found in 191ms (653 modules)
+ GET /dashboard/klinikler 404 in 76ms
+ GET /dashboard/asistan 200 in 54ms
+ GET /dashboard/klinikler 404 in 25ms
+ GET /dashboard/asistan 200 in 38ms
+ ✓ Compiled in 458ms (339 modules)
+ ✓ Compiled /dashboard/kullanicilar in 337ms (322 modules)
+ ✓ Compiled /dashboard/odalar in 316ms (648 modules)
+ ✓ Compiled in 194ms (342 modules)
+ ✓ Compiled in 410ms (648 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 1555ms (662 modules)
+ GET /dashboard/hastalar?yeni=true 200 in 1132ms
+ GET /dashboard/hastalar 200 in 1209ms
+ ○ Compiling /dashboard/klinikler ...
+ ✓ Compiled /dashboard/klinikler in 637ms (649 modules)
+ GET /dashboard/klinikler 200 in 155ms
+ GET /giris 200 in 66ms
+ ✓ Compiled /dashboard/sablonlar in 210ms (319 modules)
+ ✓ Compiled /_not-found in 178ms (652 modules)
+ GET /dashboard 404 in 60ms
+ GET /dashboard/odalar 200 in 82ms
+ GET /dashboard/randevular 404 in 25ms
+ GET /dashboard/hastalar 200 in 43ms
+ ✓ Compiled /_not-found in 1006ms (470 modules)
+ GET /giris 404 in 64ms
+ GET /giris 404 in 31ms
+ GET /giris 404 in 25ms
+ ✓ Compiled in 836ms (484 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /giris 404 in 16ms
+ GET /giris 404 in 22ms
+ ✓ Compiled in 125ms (261 modules)
+ GET /giris 404 in 20ms
+ ✓ Compiled in 139ms (261 modules)
+ ✓ Compiled in 133ms (470 modules)
+ GET /giris 404 in 248ms
+ ✓ Compiled in 132ms (261 modules)
+ GET /giris 404 in 46ms
+ ✓ Compiled in 100ms (261 modules)
+ GET /giris 404 in 22ms
+ ✓ Compiled in 110ms (261 modules)
+ GET /giris 404 in 23ms
+ ✓ Compiled in 534ms (259 modules)
+ ✓ Compiled /_not-found in 141ms (470 modules)
+ GET /giris 404 in 282ms
+ ✓ Compiled in 133ms (261 modules)
+ GET /giris 404 in 22ms
+ ✓ Compiled in 106ms (470 modules)
+ ✓ Compiled in 146ms (261 modules)
+ ✓ Compiled in 131ms (470 modules)
+ GET /giris 404 in 247ms
+ ✓ Compiled in 109ms (261 modules)
+ GET /giris 404 in 24ms
+ ✓ Compiled in 103ms (261 modules)
+ GET /giris 404 in 32ms
+ ✓ Compiled in 106ms (261 modules)
+ GET /giris 404 in 25ms
+ ✓ Compiled in 95ms (470 modules)
+ ✓ Compiled in 100ms (261 modules)
+ ✓ Compiled in 115ms (470 modules)
+ GET /giris 404 in 214ms
+ ✓ Compiled in 115ms (261 modules)
+ GET /giris 404 in 25ms
+ ✓ Compiled in 99ms (470 modules)
+ ✓ Compiled in 99ms (261 modules)
+ ✓ Compiled in 115ms (470 modules)
+ GET /giris 404 in 195ms
+ ✓ Compiled in 504ms (470 modules)
+ GET /giris 404 in 46ms
+ ✓ Compiled in 129ms (261 modules)
+ GET /giris 404 in 33ms
+ ✓ Compiled in 113ms (261 modules)
+ GET /giris 404 in 36ms
+ ✓ Compiled in 627ms (470 modules)
+ GET /giris 404 in 51ms
+ ✓ Compiled in 126ms (261 modules)
+ GET /giris 404 in 28ms
+ ✓ Compiled in 98ms (470 modules)
+ ✓ Compiled in 105ms (261 modules)
+ GET /giris 404 in 45ms
+ ✓ Compiled in 175ms (261 modules)
+ GET /giris 404 in 35ms
+ ✓ Compiled in 108ms (261 modules)
+ GET /giris 404 in 31ms
+ ✓ Compiled in 106ms (470 modules)
+ ✓ Compiled in 111ms (261 modules)
+ GET /giris 404 in 72ms
+ ✓ Compiled in 208ms (470 modules)
+ ✓ Compiled in 259ms (259 modules)
+ ✓ Compiled in 111ms (259 modules)
+ ✓ Compiled / in 433ms (456 modules)
+ GET / 307 in 589ms
+ ✓ Compiled /login in 285ms (482 modules)
+ GET /login 200 in 391ms
+ ✓ Compiled /_not-found in 76ms (485 modules)
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1704ms (709 modules)
+ GET /_next/static/css/app/layout.css?v=1787855312951 500 in 4441ms
+ GET /_next/static/chunks/main-app.js?v=1787855312951 500 in 4138ms
+ GET /_next/static/chunks/app/layout.js 500 in 4049ms
+ GET /_next/static/chunks/app-pages-internals.js 500 in 4099ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/dashboard/hastalar/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/dashboard/hastalar/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/dashboard/hastalar/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/compiled/webpack/bundle5.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/compiled/webpack/bundle5.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/compiled/webpack/webpack.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/compiled/webpack/webpack.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/plugins/define-env-plugin.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/plugins/define-env-plugin.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/swc/index.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/swc/index.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/dashboard/hastalar/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/dashboard/hastalar/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/dashboard/hastalar/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/giris/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/giris/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/giris/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/giris/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/giris/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/giris/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/dashboard/hastalar/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/dashboard/hastalar/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/dashboard/hastalar/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/dashboard/hastalar/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/dashboard/hastalar/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/dashboard/hastalar/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/giris/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/giris/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/giris/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/handle-externals.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js
+ GET /login 200 in 214ms
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/css/app/layout.css?v=1787855365084 500 in 34ms
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/chunks/main-app.js?v=1787855365084 500 in 49ms
+ GET /_next/static/chunks/app-pages-internals.js 500 in 45ms
+ GET /_next/static/chunks/app/layout.js 500 in 39ms
+ GET /login 200 in 33ms
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/css/app/layout.css?v=1787855365489 500 in 14ms
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/chunks/main-app.js?v=1787855365489 500 in 35ms
+ GET /_next/static/chunks/app-pages-internals.js 500 in 35ms
+ GET /_next/static/chunks/app/layout.js 500 in 29ms
+ GET /login? 200 in 39ms
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/css/app/layout.css?v=1787855367816 500 in 11ms
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/chunks/app-pages-internals.js 500 in 36ms
+ GET /_next/static/chunks/app/layout.js 500 in 32ms
+ GET /_next/static/chunks/main-app.js?v=1787855367816 500 in 32ms
+ ✓ Compiled in 738ms (709 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/giris/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/giris/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/giris/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/giris/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/dashboard/hastalar/page' in /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server for build dependencies doesn't lead to expected result '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js', but to 'Error: Can't resolve '../../../../.next/server/app/dashboard/hastalar/page' in '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/dashboard/hastalar/page (expected /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/dashboard/hastalar/page.js)
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+<w>  at file dependencies /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at file /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+<w>  at resolve commonjs /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+ ✓ Compiled in 454ms (437 modules)
+ ✓ Compiled in 107ms (437 modules)
+ GET /login? 200 in 124ms
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './390.js'
+Require stack:
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js
+- /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:198:28)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js:162:22)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5279
+    at Object.<anonymous> (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/_not-found/page.js:1:5320)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js:109:84)
+    at /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:84
+    at async loadComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js:98:26)
+    at async DevServer.findPageComponentsImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/next-server.js:710:36)
+    at async DevServer.findPageComponents (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2097:30)
+    at async pipe.req.req (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:2063:30)
+    at async DevServer.pipeImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/base-server.js:920:25)
+    at async /Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:368:24)
+    at async requestHandlerImpl (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/webpack-runtime.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/.next/server/app/login/page.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/require.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/load-components.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/build/utils.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/abdullahsahin/Desktop/Projects/MonHBYS/frontend/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/chunks/main-app.js?v=1787855382362 500 in 33ms
+ GET /_next/static/chunks/app-pages-internals.js 500 in 30ms
+[?25h
